@@ -1,0 +1,1 @@
+# Shorts-claude-skill
